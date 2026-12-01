@@ -1,0 +1,6 @@
+Alice,92
+Bob,78
+Charlie,55
+David,85
+Emma,82
+InvalidRecord
